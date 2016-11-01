@@ -1,11 +1,13 @@
-PostgreSQL Magazine Wiki / How To Contribute ?
+PostgreSQL Magazine Wiki
 ==================================================================================
 
-
+How To Contribute ?
+------------------------------------------------------------------------------------
 
 PostgreSQL Magazine is an open project. 
 You can contribute in various ways: writing, editing, translating, proofreading, etc.
 
+[[01/home]]
 
 Mailing List
 -----------------------------
